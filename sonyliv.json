@@ -1,7 +1,7 @@
 {
     "name": "Sonyliv Live Matches Data in Json",
     "telegram": "t.me/sportlink10",
-    "last update time": "00:35:23 06-12-2026",
+    "last update time": "00:40:23 06-12-2026",
     "matches": [
         {
             "event_category": "Fight Sports",
@@ -12,9 +12,9 @@
             "audioLanguageName": "ENG",
             "event_name": "UFC Fight Night - Israel Adesanya vs Roman Kopylov",
             "match_name": "UFC Fight Night - Israel Adesanya vs Roman Kopylov - 5 Dec 2026 [ENG]",
-            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/UFC_UFCF0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796540376~acl=/*~id=99376722243374220291112723018288~hmac=ed24d18258378b658d5ecf14c8344268efc5af818a90f970c907842bbe573db9",
-            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/UFC_UFCF0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796540376~acl=/*~id=99376722243374220291112723018288~hmac=ed24d18258378b658d5ecf14c8344268efc5af818a90f970c907842bbe573db9",
-            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/UFC_UFCF0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796540376~acl=/*~id=99376722243374220291112723018288~hmac=ed24d18258378b658d5ecf14c8344268efc5af818a90f970c907842bbe573db9"
+            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/UFC_UFCF0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796540982~acl=/*~id=11634108012956479375857242015665~hmac=8076fe69f9b364a76e59f301157076c889b13d5424fa766cc0f8fa618c3f9822",
+            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/UFC_UFCF0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796540982~acl=/*~id=11634108012956479375857242015665~hmac=8076fe69f9b364a76e59f301157076c889b13d5424fa766cc0f8fa618c3f9822",
+            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/UFC_UFCF0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796540982~acl=/*~id=11634108012956479375857242015665~hmac=8076fe69f9b364a76e59f301157076c889b13d5424fa766cc0f8fa618c3f9822"
         },
         {
             "event_category": "Fight Sports",
@@ -25,9 +25,9 @@
             "audioLanguageName": "HIN",
             "event_name": "UFC Fight Night - Israel Adesanya vs Roman Kopylov",
             "match_name": "UFC Fight Night - Israel Adesanya vs Roman Kopylov - 5 Dec 2026 [HIN]",
-            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/UFC_UFCF0512/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796540376~acl=/*~id=99376722243374220291112723018288~hmac=ed24d18258378b658d5ecf14c8344268efc5af818a90f970c907842bbe573db9",
-            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/UFC_UFCF0512/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796540376~acl=/*~id=99376722243374220291112723018288~hmac=ed24d18258378b658d5ecf14c8344268efc5af818a90f970c907842bbe573db9",
-            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/UFC_UFCF0512/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796540376~acl=/*~id=99376722243374220291112723018288~hmac=ed24d18258378b658d5ecf14c8344268efc5af818a90f970c907842bbe573db9"
+            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/UFC_UFCF0512/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796540982~acl=/*~id=11634108012956479375857242015665~hmac=8076fe69f9b364a76e59f301157076c889b13d5424fa766cc0f8fa618c3f9822",
+            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/UFC_UFCF0512/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796540982~acl=/*~id=11634108012956479375857242015665~hmac=8076fe69f9b364a76e59f301157076c889b13d5424fa766cc0f8fa618c3f9822",
+            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/UFC_UFCF0512/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796540982~acl=/*~id=11634108012956479375857242015665~hmac=8076fe69f9b364a76e59f301157076c889b13d5424fa766cc0f8fa618c3f9822"
         },
         {
             "event_category": "Fight Sports",
@@ -38,9 +38,9 @@
             "audioLanguageName": "TAM",
             "event_name": "UFC Fight Night - Israel Adesanya vs Roman Kopylov",
             "match_name": "UFC Fight Night - Israel Adesanya vs Roman Kopylov - 5 Dec 2026 [TAM]",
-            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/UFC_UFCF0512/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796540376~acl=/*~id=99376722243374220291112723018288~hmac=ed24d18258378b658d5ecf14c8344268efc5af818a90f970c907842bbe573db9",
-            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/UFC_UFCF0512/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796540376~acl=/*~id=99376722243374220291112723018288~hmac=ed24d18258378b658d5ecf14c8344268efc5af818a90f970c907842bbe573db9",
-            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/UFC_UFCF0512/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796540376~acl=/*~id=99376722243374220291112723018288~hmac=ed24d18258378b658d5ecf14c8344268efc5af818a90f970c907842bbe573db9"
+            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/UFC_UFCF0512/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796540982~acl=/*~id=11634108012956479375857242015665~hmac=8076fe69f9b364a76e59f301157076c889b13d5424fa766cc0f8fa618c3f9822",
+            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/UFC_UFCF0512/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796540982~acl=/*~id=11634108012956479375857242015665~hmac=8076fe69f9b364a76e59f301157076c889b13d5424fa766cc0f8fa618c3f9822",
+            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/UFC_UFCF0512/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796540982~acl=/*~id=11634108012956479375857242015665~hmac=8076fe69f9b364a76e59f301157076c889b13d5424fa766cc0f8fa618c3f9822"
         },
         {
             "event_category": "Fight Sports",
@@ -51,9 +51,9 @@
             "audioLanguageName": "TEL",
             "event_name": "UFC Fight Night - Israel Adesanya vs Roman Kopylov",
             "match_name": "UFC Fight Night - Israel Adesanya vs Roman Kopylov - 5 Dec 2026 [TEL]",
-            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/UFC_UFCF0512/TEL/std_lrh-800300010.m3u8?hdnea=exp=1796540376~acl=/*~id=99376722243374220291112723018288~hmac=ed24d18258378b658d5ecf14c8344268efc5af818a90f970c907842bbe573db9",
-            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/UFC_UFCF0512/TEL/std_lrh-800300010.m3u8?hdnea=exp=1796540376~acl=/*~id=99376722243374220291112723018288~hmac=ed24d18258378b658d5ecf14c8344268efc5af818a90f970c907842bbe573db9",
-            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/UFC_UFCF0512/TEL/std_lrh-800300010.m3u8?hdnea=exp=1796540376~acl=/*~id=99376722243374220291112723018288~hmac=ed24d18258378b658d5ecf14c8344268efc5af818a90f970c907842bbe573db9"
+            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/UFC_UFCF0512/TEL/std_lrh-800300010.m3u8?hdnea=exp=1796540982~acl=/*~id=11634108012956479375857242015665~hmac=8076fe69f9b364a76e59f301157076c889b13d5424fa766cc0f8fa618c3f9822",
+            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/UFC_UFCF0512/TEL/std_lrh-800300010.m3u8?hdnea=exp=1796540982~acl=/*~id=11634108012956479375857242015665~hmac=8076fe69f9b364a76e59f301157076c889b13d5424fa766cc0f8fa618c3f9822",
+            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/UFC_UFCF0512/TEL/std_lrh-800300010.m3u8?hdnea=exp=1796540982~acl=/*~id=11634108012956479375857242015665~hmac=8076fe69f9b364a76e59f301157076c889b13d5424fa766cc0f8fa618c3f9822"
         },
         {
             "event_category": "Fight Sports",
@@ -64,9 +64,9 @@
             "audioLanguageName": "KAN",
             "event_name": "UFC Fight Night - Israel Adesanya vs Roman Kopylov",
             "match_name": "UFC Fight Night - Israel Adesanya vs Roman Kopylov - 5 Dec 2026 [KAN]",
-            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/UFC_UFCF0512/KAN/std_lrh-800300010.m3u8?hdnea=exp=1796540376~acl=/*~id=99376722243374220291112723018288~hmac=ed24d18258378b658d5ecf14c8344268efc5af818a90f970c907842bbe573db9",
-            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/UFC_UFCF0512/KAN/std_lrh-800300010.m3u8?hdnea=exp=1796540376~acl=/*~id=99376722243374220291112723018288~hmac=ed24d18258378b658d5ecf14c8344268efc5af818a90f970c907842bbe573db9",
-            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/UFC_UFCF0512/KAN/std_lrh-800300010.m3u8?hdnea=exp=1796540376~acl=/*~id=99376722243374220291112723018288~hmac=ed24d18258378b658d5ecf14c8344268efc5af818a90f970c907842bbe573db9"
+            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/UFC_UFCF0512/KAN/std_lrh-800300010.m3u8?hdnea=exp=1796540982~acl=/*~id=11634108012956479375857242015665~hmac=8076fe69f9b364a76e59f301157076c889b13d5424fa766cc0f8fa618c3f9822",
+            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/UFC_UFCF0512/KAN/std_lrh-800300010.m3u8?hdnea=exp=1796540982~acl=/*~id=11634108012956479375857242015665~hmac=8076fe69f9b364a76e59f301157076c889b13d5424fa766cc0f8fa618c3f9822",
+            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/UFC_UFCF0512/KAN/std_lrh-800300010.m3u8?hdnea=exp=1796540982~acl=/*~id=11634108012956479375857242015665~hmac=8076fe69f9b364a76e59f301157076c889b13d5424fa766cc0f8fa618c3f9822"
         },
         {
             "event_category": "Football",
