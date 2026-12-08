@@ -1,37 +1,37 @@
 #EXTM3U
-#DATE:- 09-12-2026 02:35
+#DATE:- 09-12-2026 02:40
 # Written and Directed by sayan
 # Join us on Telegram: t.me/sportlink10
 
 #EXTINF:-1, tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030015/1795621028312706_UCL26_Barcelona-vs-Man-City-_live_landscape_thumb.jpg" group-title="SonyLiv-Football", FC Barcelona vs Manchester City - 9 Dec 2026 [ENG]
-https://sonyeventsglobal.akamaized.net/hls/live/2120308/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796806231~acl=/*~id=51345246614768475797212992141122~hmac=6815496ec49d935aca083343c8f6d3be5e90431f0a1bca95fa840ca278cc6c90
+https://sonyeventsglobal.akamaized.net/hls/live/2120308/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796806838~acl=/*~id=55286988134934481218874421880899~hmac=ab4716563a5d8d17738744cdef3db97e4af19479f772cffd7c74a8260f96d477
 
 #EXTINF:-1, tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030015/1795621028312706_UCL26_Barcelona-vs-Man-City-_live_landscape_thumb.jpg" group-title="SonyLiv-Football", FC Barcelona vs Manchester City - 9 Dec 2026 [HIN]
-https://sonyeventsglobal.akamaized.net/hls/live/2094588/Footlive0812/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796806231~acl=/*~id=51345246614768475797212992141122~hmac=6815496ec49d935aca083343c8f6d3be5e90431f0a1bca95fa840ca278cc6c90
+https://sonyeventsglobal.akamaized.net/hls/live/2094588/Footlive0812/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796806838~acl=/*~id=55286988134934481218874421880899~hmac=ab4716563a5d8d17738744cdef3db97e4af19479f772cffd7c74a8260f96d477
 
 #EXTINF:-1, tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030015/1795621028312706_UCL26_Barcelona-vs-Man-City-_live_landscape_thumb.jpg" group-title="SonyLiv-Football", FC Barcelona vs Manchester City - 9 Dec 2026 [TAM]
-https://sonyeventsglobal.akamaized.net/hls/live/2120307/Footlive0812/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796806231~acl=/*~id=51345246614768475797212992141122~hmac=6815496ec49d935aca083343c8f6d3be5e90431f0a1bca95fa840ca278cc6c90
+https://sonyeventsglobal.akamaized.net/hls/live/2120307/Footlive0812/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796806838~acl=/*~id=55286988134934481218874421880899~hmac=ab4716563a5d8d17738744cdef3db97e4af19479f772cffd7c74a8260f96d477
 
 #EXTINF:-1, tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030015/1795621028312706_UCL26_Barcelona-vs-Man-City-_live_landscape_thumb.jpg" group-title="SonyLiv-Football", FC Barcelona vs Manchester City - 9 Dec 2026 [TEL]
-https://sonyeventsglobal.akamaized.net/hls/live/2120306/Footlive0812/TEL/std_lrh-800300010.m3u8?hdnea=exp=1796806231~acl=/*~id=51345246614768475797212992141122~hmac=6815496ec49d935aca083343c8f6d3be5e90431f0a1bca95fa840ca278cc6c90
+https://sonyeventsglobal.akamaized.net/hls/live/2120306/Footlive0812/TEL/std_lrh-800300010.m3u8?hdnea=exp=1796806838~acl=/*~id=55286988134934481218874421880899~hmac=ab4716563a5d8d17738744cdef3db97e4af19479f772cffd7c74a8260f96d477
 
 #EXTINF:-1, tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030015/1795621028312706_UCL26_Barcelona-vs-Man-City-_live_landscape_thumb.jpg" group-title="SonyLiv-Football", FC Barcelona vs Manchester City - 9 Dec 2026 [KAN]
-https://sonyeventsglobal.akamaized.net/hls/live/2005444/Footlive0812/KAN/std_lrh-800300010.m3u8?hdnea=exp=1796806231~acl=/*~id=51345246614768475797212992141122~hmac=6815496ec49d935aca083343c8f6d3be5e90431f0a1bca95fa840ca278cc6c90
+https://sonyeventsglobal.akamaized.net/hls/live/2005444/Footlive0812/KAN/std_lrh-800300010.m3u8?hdnea=exp=1796806838~acl=/*~id=55286988134934481218874421880899~hmac=ab4716563a5d8d17738744cdef3db97e4af19479f772cffd7c74a8260f96d477
 
 #EXTINF:-1, tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030015/1795619398975705_UCL26_Aston-Villa-vs-PSG_live_landscape_thumb.jpg" group-title="SonyLiv-Football", Aston Villa vs PSG - 9 Dec 2026 [ENG]
-https://sonyeventsglobal.akamaized.net/hls/live/2094589/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796806231~acl=/*~id=51345246614768475797212992141122~hmac=6815496ec49d935aca083343c8f6d3be5e90431f0a1bca95fa840ca278cc6c90
+https://sonyeventsglobal.akamaized.net/hls/live/2094589/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796806838~acl=/*~id=55286988134934481218874421880899~hmac=ab4716563a5d8d17738744cdef3db97e4af19479f772cffd7c74a8260f96d477
 
 #EXTINF:-1, tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030055/1795672896301264_UCL26_Man-United-vs-RB-Leipzig_live_landscape_thumb.jpg" group-title="SonyLiv-Football", Manchester United vs RB Leipzig - 9 Dec 2026 [ENG]
-https://sonyeventsglobal.akamaized.net/hls/live/2094587/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796806231~acl=/*~id=51345246614768475797212992141122~hmac=6815496ec49d935aca083343c8f6d3be5e90431f0a1bca95fa840ca278cc6c90
+https://sonyeventsglobal.akamaized.net/hls/live/2094587/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796806838~acl=/*~id=55286988134934481218874421880899~hmac=ab4716563a5d8d17738744cdef3db97e4af19479f772cffd7c74a8260f96d477
 
 #EXTINF:-1, tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030369/1795621942432121_UCL26_Bayern_vsSlavia-Praha_live_landscape_thumb.jpg" group-title="SonyLiv-Football", Bayern München vs Slavia Praha - 9 Dec 2026 [ENG]
-https://sonyeventsglobal.akamaized.net/hls/live/2120303/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796806231~acl=/*~id=51345246614768475797212992141122~hmac=6815496ec49d935aca083343c8f6d3be5e90431f0a1bca95fa840ca278cc6c90
+https://sonyeventsglobal.akamaized.net/hls/live/2120303/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796806838~acl=/*~id=55286988134934481218874421880899~hmac=ab4716563a5d8d17738744cdef3db97e4af19479f772cffd7c74a8260f96d477
 
 #EXTINF:-1, tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030015/1795619041141706_UCL26_Roma-vs-Sporting_live_landscape_thumb.jpg" group-title="SonyLiv-Football", Roma vs Sporting CP - 9 Dec 2026 [ENG]
-https://sonyeventsglobal.akamaized.net/hls/live/2120305/footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796806231~acl=/*~id=51345246614768475797212992141122~hmac=6815496ec49d935aca083343c8f6d3be5e90431f0a1bca95fa840ca278cc6c90
+https://sonyeventsglobal.akamaized.net/hls/live/2120305/footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796806838~acl=/*~id=55286988134934481218874421880899~hmac=ab4716563a5d8d17738744cdef3db97e4af19479f772cffd7c74a8260f96d477
 
 #EXTINF:-1, tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030015/1795615604861705_UCL26_Athens-FC-vs-Galatasaray_live_landscape_thumb.jpg" group-title="SonyLiv-Football", Athens FC vs Galatasaray - 9 Dec 2026 [ENG]
-https://sonyeventsglobal.akamaized.net/hls/live/2018457/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796806231~acl=/*~id=51345246614768475797212992141122~hmac=6815496ec49d935aca083343c8f6d3be5e90431f0a1bca95fa840ca278cc6c90
+https://sonyeventsglobal.akamaized.net/hls/live/2018457/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796806838~acl=/*~id=55286988134934481218874421880899~hmac=ab4716563a5d8d17738744cdef3db97e4af19479f772cffd7c74a8260f96d477
 
 #EXTINF:-1, tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030055/1795673357787264_UCL26_Napoli-vs-Club-Brugge_live_landscape_thumb.jpg" group-title="SonyLiv-Football", Napoli vs Club Brugge - 9 Dec 2026 [ENG]
-https://sonyeventsglobal.akamaized.net/hls/live/2120304/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796806231~acl=/*~id=51345246614768475797212992141122~hmac=6815496ec49d935aca083343c8f6d3be5e90431f0a1bca95fa840ca278cc6c90
+https://sonyeventsglobal.akamaized.net/hls/live/2120304/Footlive0812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796806838~acl=/*~id=55286988134934481218874421880899~hmac=ab4716563a5d8d17738744cdef3db97e4af19479f772cffd7c74a8260f96d477
