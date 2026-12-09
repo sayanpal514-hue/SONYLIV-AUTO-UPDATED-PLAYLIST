@@ -1,40 +1,37 @@
 #EXTM3U
-#DATE:- 10-12-2026 01:25
+#DATE:- 10-12-2026 01:30
 # Written and Directed by sayan
 # Join us on Telegram: t.me/sportlink10
 
 #EXTINF:-1, tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030380/1795690328846899_UCL26_Arsenal-FC-vs-Real-Madrid_live_landscape_thumb.jpg" group-title="SonyLiv-Football", Arsenal FC vs Real Madrid - 10 Dec 2026 [ENG]
-https://sonyeventsglobal.akamaized.net/hls/live/2120306/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796888673~acl=/*~id=75206343631205782182254612576986~hmac=1635f0e195920a6aeb0794116af132aff9901a88fc977724f68156866040b2ad
+https://sonyeventsglobal.akamaized.net/hls/live/2120306/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796889282~acl=/*~id=46058523557087431559494891973447~hmac=a8fc020706d67d9cf8f416cd607b948341e1c183278d331d816128c53fae9779
 
 #EXTINF:-1, tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030380/1795690328846899_UCL26_Arsenal-FC-vs-Real-Madrid_live_landscape_thumb.jpg" group-title="SonyLiv-Football", Arsenal FC vs Real Madrid - 10 Dec 2026 [HIN]
-https://sonyeventsglobal.akamaized.net/hls/live/2120301/Footlive0912/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796888673~acl=/*~id=75206343631205782182254612576986~hmac=1635f0e195920a6aeb0794116af132aff9901a88fc977724f68156866040b2ad
+https://sonyeventsglobal.akamaized.net/hls/live/2120301/Footlive0912/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796889282~acl=/*~id=46058523557087431559494891973447~hmac=a8fc020706d67d9cf8f416cd607b948341e1c183278d331d816128c53fae9779
 
 #EXTINF:-1, tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030380/1795690328846899_UCL26_Arsenal-FC-vs-Real-Madrid_live_landscape_thumb.jpg" group-title="SonyLiv-Football", Arsenal FC vs Real Madrid - 10 Dec 2026 [TAM]
-https://sonyeventsglobal.akamaized.net/hls/live/2120303/Footlive0912/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796888673~acl=/*~id=75206343631205782182254612576986~hmac=1635f0e195920a6aeb0794116af132aff9901a88fc977724f68156866040b2ad
+https://sonyeventsglobal.akamaized.net/hls/live/2120303/Footlive0912/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796889282~acl=/*~id=46058523557087431559494891973447~hmac=a8fc020706d67d9cf8f416cd607b948341e1c183278d331d816128c53fae9779
 
 #EXTINF:-1, tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030380/1795690328846899_UCL26_Arsenal-FC-vs-Real-Madrid_live_landscape_thumb.jpg" group-title="SonyLiv-Football", Arsenal FC vs Real Madrid - 10 Dec 2026 [TEL]
-https://sonyeventsglobal.akamaized.net/hls/live/2120307/Footlive0912/TEL/std_lrh-800300010.m3u8?hdnea=exp=1796888673~acl=/*~id=75206343631205782182254612576986~hmac=1635f0e195920a6aeb0794116af132aff9901a88fc977724f68156866040b2ad
+https://sonyeventsglobal.akamaized.net/hls/live/2120307/Footlive0912/TEL/std_lrh-800300010.m3u8?hdnea=exp=1796889282~acl=/*~id=46058523557087431559494891973447~hmac=a8fc020706d67d9cf8f416cd607b948341e1c183278d331d816128c53fae9779
 
 #EXTINF:-1, tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030380/1795690328846899_UCL26_Arsenal-FC-vs-Real-Madrid_live_landscape_thumb.jpg" group-title="SonyLiv-Football", Arsenal FC vs Real Madrid - 10 Dec 2026 [KAN]
-https://sonyeventsglobal.akamaized.net/hls/live/2120304/Footlive0912/KAN/std_lrh-800300010.m3u8?hdnea=exp=1796888673~acl=/*~id=75206343631205782182254612576986~hmac=1635f0e195920a6aeb0794116af132aff9901a88fc977724f68156866040b2ad
+https://sonyeventsglobal.akamaized.net/hls/live/2120304/Footlive0912/KAN/std_lrh-800300010.m3u8?hdnea=exp=1796889282~acl=/*~id=46058523557087431559494891973447~hmac=a8fc020706d67d9cf8f416cd607b948341e1c183278d331d816128c53fae9779
 
 #EXTINF:-1, tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030380/1795700218371899_UCL26_Liverpool-vs-FC-Porto_live_landscape_thumb.jpg" group-title="SonyLiv-Football", Liverpool vs FC Porto - 10 Dec 2026 [ENG]
-https://sonyeventsglobal.akamaized.net/hls/live/2120299/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796888673~acl=/*~id=75206343631205782182254612576986~hmac=1635f0e195920a6aeb0794116af132aff9901a88fc977724f68156866040b2ad
+https://sonyeventsglobal.akamaized.net/hls/live/2120299/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796889282~acl=/*~id=46058523557087431559494891973447~hmac=a8fc020706d67d9cf8f416cd607b948341e1c183278d331d816128c53fae9779
 
 #EXTINF:-1, tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030380/1795678116660899_UCL26_Borussia-Dortmund-vs-FC-Internazionale-Milano_live_landscape_thumb.jpg" group-title="SonyLiv-Football", Borussia Dortmund vs Inter Milan - 10 Dec 2026 [ENG]
-https://sonyeventsglobal.akamaized.net/hls/live/2094590/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796888673~acl=/*~id=75206343631205782182254612576986~hmac=1635f0e195920a6aeb0794116af132aff9901a88fc977724f68156866040b2ad
+https://sonyeventsglobal.akamaized.net/hls/live/2094590/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796889282~acl=/*~id=46058523557087431559494891973447~hmac=a8fc020706d67d9cf8f416cd607b948341e1c183278d331d816128c53fae9779
 
 #EXTINF:-1, tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030385/1795759963701119_UCL26_PSV_vs_Atletico_live_landscape_thumb.jpg" group-title="SonyLiv-Football", PSV vs Atlético de Madrid - 10 Dec 2026 [ENG]
-https://sonyeventsglobal.akamaized.net/hls/live/2037142/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796888673~acl=/*~id=75206343631205782182254612576986~hmac=1635f0e195920a6aeb0794116af132aff9901a88fc977724f68156866040b2ad
-
-#EXTINF:-1, tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030055/1795675408249264_UCL26_Real-Betis-vs-Como_live_landscape_thumb.jpg" group-title="SonyLiv-Football", Real Betis vs Como - 9 Dec 2026 [ENG]
-https://sonyeventsglobal.akamaized.net/hls/live/2043696/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796888673~acl=/*~id=75206343631205782182254612576986~hmac=1635f0e195920a6aeb0794116af132aff9901a88fc977724f68156866040b2ad
+https://sonyeventsglobal.akamaized.net/hls/live/2037142/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796889282~acl=/*~id=46058523557087431559494891973447~hmac=a8fc020706d67d9cf8f416cd607b948341e1c183278d331d816128c53fae9779
 
 #EXTINF:-1, tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030380/1795693266043899_UCL26_LASK-vs-Fenerbahce_live_landscape_thumb.jpg" group-title="SonyLiv-Football", LASK vs Fenerbahçe - 10 Dec 2026 [ENG]
-https://sonyeventsglobal.akamaized.net/hls/live/2105080/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796888673~acl=/*~id=75206343631205782182254612576986~hmac=1635f0e195920a6aeb0794116af132aff9901a88fc977724f68156866040b2ad
+https://sonyeventsglobal.akamaized.net/hls/live/2105080/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796889282~acl=/*~id=46058523557087431559494891973447~hmac=a8fc020706d67d9cf8f416cd607b948341e1c183278d331d816128c53fae9779
 
 #EXTINF:-1, tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030385/1795761220215119_UCL26_Stuttgart-vs-LOSC-Lille_live_landscape_thumb.jpg" group-title="SonyLiv-Football", Stuttgart vs LOSC Lille - 10 Dec 2026 [ENG]
-https://sonyeventsglobal.akamaized.net/hls/live/2037143/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796888673~acl=/*~id=75206343631205782182254612576986~hmac=1635f0e195920a6aeb0794116af132aff9901a88fc977724f68156866040b2ad
+https://sonyeventsglobal.akamaized.net/hls/live/2037143/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796889282~acl=/*~id=46058523557087431559494891973447~hmac=a8fc020706d67d9cf8f416cd607b948341e1c183278d331d816128c53fae9779
 
 #EXTINF:-1, tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030386/1795760677869545_UCL26_Lens-vs-Bodo-Glimt_live_landscape_thumb.jpg" group-title="SonyLiv-Football", Lens vs Bodø/Glimt - 10 Dec 2026 [ENG]
-https://sonyeventsglobal.akamaized.net/hls/live/2120300/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796888673~acl=/*~id=75206343631205782182254612576986~hmac=1635f0e195920a6aeb0794116af132aff9901a88fc977724f68156866040b2ad
+https://sonyeventsglobal.akamaized.net/hls/live/2120300/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796889282~acl=/*~id=46058523557087431559494891973447~hmac=a8fc020706d67d9cf8f416cd607b948341e1c183278d331d816128c53fae9779
