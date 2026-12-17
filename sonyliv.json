@@ -1,8 +1,21 @@
 {
     "name": "Sonyliv Live Matches Data in Json",
     "telegram": "t.me/sportlink10",
-    "last update time": "01:05:23 18-12-2026",
+    "last update time": "01:10:23 18-12-2026",
     "matches": [
+        {
+            "event_category": "Football",
+            "isLive": true,
+            "contentId": "1090559634_ENG",
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030764/1796313832000956_UECL26_MD6_Panathinaikos_FC_vs_Brighton_landscape_thumb.jpg",
+            "broadcast_channel": "Sony Sports Ten 2",
+            "audioLanguageName": "ENG",
+            "event_name": "UEFA Conference League 2026-27",
+            "match_name": "Panathinaikos FC vs Brighton & Hove Albion - 18 Dec 2026 [ENG]",
+            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022317/footlive1712/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797579600~acl=/*~id=70338926999624083300839812849061~hmac=43ed950b31d9f242cd1b28e525768234e7ca9729fd8df0ef9e3997e774f74f4e",
+            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022317/footlive1712/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797579600~acl=/*~id=70338926999624083300839812849061~hmac=43ed950b31d9f242cd1b28e525768234e7ca9729fd8df0ef9e3997e774f74f4e",
+            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022317/footlive1712/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797579600~acl=/*~id=70338926999624083300839812849061~hmac=43ed950b31d9f242cd1b28e525768234e7ca9729fd8df0ef9e3997e774f74f4e"
+        },
         {
             "event_category": "Cricket",
             "isLive": false,
