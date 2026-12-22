@@ -1,4 +1,10 @@
 #EXTM3U
-#DATE:- 22-12-2026 16:00
+#DATE:- 22-12-2026 16:05
 # Written and Directed by sayan
 # Join us on Telegram: t.me/sportlink10
+
+#EXTINF:-1, tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796318603351168_ISL26_BengaluruFC_vs_punjabFC_landscape_thumb.jpg" group-title="SonyLiv-Football", Bengaluru FC vs Punjab FC - 22 Dec 2026 [ENG]
+https://sonyeventsglobal.akamaized.net/hls/live/2120299/footlive2212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797978721~acl=/*~id=39047953914686894630033240914518~hmac=4693358c32358b54774bd2b1fa830fa1775631d9cb78b27eea0935e04ece87fc
+
+#EXTINF:-1, tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796318603351168_ISL26_BengaluruFC_vs_punjabFC_landscape_thumb.jpg" group-title="SonyLiv-Football", Bengaluru FC vs Punjab FC - 22 Dec 2026 [HIN]
+https://sonyeventsglobal.akamaized.net/hls/live/2120301/footlive2212/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797978721~acl=/*~id=39047953914686894630033240914518~hmac=4693358c32358b54774bd2b1fa830fa1775631d9cb78b27eea0935e04ece87fc
