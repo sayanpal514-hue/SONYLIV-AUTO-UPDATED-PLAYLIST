@@ -1,7 +1,7 @@
 {
     "name": "Sonyliv Live Matches Data in Json",
     "telegram": "t.me/sportlink10",
-    "last update time": "11:10:23 27-12-2026",
+    "last update time": "11:15:23 27-12-2026",
     "matches": [
         {
             "event_category": "Cricket",
@@ -12,9 +12,9 @@
             "audioLanguageName": "ENG",
             "event_name": "Men's Super Smash 2026/27",
             "match_name": "Auckland Aces vs Northern Brave - 27 Dec 2026  [ENG]",
-            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive2712/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798392278~acl=/*~id=63494385968617256963677237454420~hmac=5f76b4e615d5bcde10369bf16f33b1083f531d2083c2ddcf0e265cd8a592ec33",
-            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive2712/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798392278~acl=/*~id=63494385968617256963677237454420~hmac=5f76b4e615d5bcde10369bf16f33b1083f531d2083c2ddcf0e265cd8a592ec33",
-            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive2712/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798392278~acl=/*~id=63494385968617256963677237454420~hmac=5f76b4e615d5bcde10369bf16f33b1083f531d2083c2ddcf0e265cd8a592ec33"
+            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive2712/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798393492~acl=/*~id=81316954357577647073939030611053~hmac=a3b9857b5964d8c27d0408df186952c84672c38ccf514aca3bb0eb9fa72e42e6",
+            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive2712/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798393492~acl=/*~id=81316954357577647073939030611053~hmac=a3b9857b5964d8c27d0408df186952c84672c38ccf514aca3bb0eb9fa72e42e6",
+            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive2712/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798393492~acl=/*~id=81316954357577647073939030611053~hmac=a3b9857b5964d8c27d0408df186952c84672c38ccf514aca3bb0eb9fa72e42e6"
         },
         {
             "event_category": "Cricket",
