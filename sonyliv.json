@@ -1,20 +1,16 @@
 {
     "name": "Sonyliv Live Matches Data in Json",
     "telegram": "t.me/sportlink10",
-    "last update time": "11:30:23 30-12-2026",
+    "last update time": "00:52:43 31-12-2026",
     "matches": [
         {
-            "event_category": "Cricket",
-            "isLive": true,
-            "contentId": "1090560781_ENG",
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031487/1798284854700155_SuperSmash_mens_Northern_Brave_vs_Central_Stags_landscape_thumb.jpg",
-            "broadcast_channel": "Sony Sports Ten 5",
-            "audioLanguageName": "ENG",
-            "event_name": "Men's Super Smash 2026/27",
-            "match_name": "Northern Brave vs Central Stags - 30 Dec 2026  [ENG]",
-            "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive3012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798653371~acl=/*~id=95360551942566104129570605886659~hmac=08f558f28a26c3e80ae3dd4cc716bbcc53081fd49f9db265e920910512b83238",
-            "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive3012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798653371~acl=/*~id=95360551942566104129570605886659~hmac=08f558f28a26c3e80ae3dd4cc716bbcc53081fd49f9db265e920910512b83238",
-            "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive3012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798653371~acl=/*~id=95360551942566104129570605886659~hmac=08f558f28a26c3e80ae3dd4cc716bbcc53081fd49f9db265e920910512b83238"
+            "event_category": "Football",
+            "isLive": false,
+            "contentId": 1090560411,
+            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031545/1798449347291407_ISL_Bengaluru-FC-vs-Kerala-Blasters-FC_Promo_DDT_landscape_thumb.jpg",
+            "broadcast_channel": "Sony Sports Ten 2",
+            "audioLanguageName": "HIN",
+            "event_name": "Upcoming - MG Indian Super League 2026-27"
         },
         {
             "event_category": "Cricket",
@@ -24,15 +20,6 @@
             "broadcast_channel": "Sony Sports Ten 5",
             "audioLanguageName": "ENG",
             "event_name": "Upcoming - 26 Ke Special 26"
-        },
-        {
-            "event_category": "Football",
-            "isLive": false,
-            "contentId": 1090560411,
-            "src": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031545/1798449347291407_ISL_Bengaluru-FC-vs-Kerala-Blasters-FC_Promo_DDT_landscape_thumb.jpg",
-            "broadcast_channel": "Sony Sports Ten 2",
-            "audioLanguageName": "HIN",
-            "event_name": "Upcoming - MG Indian Super League 2026-27"
         },
         {
             "event_category": "Tennis",
